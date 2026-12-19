@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<script src="/amatu.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PDF Gallery</title>
+<meta name="description" content="Rak penyimpanan dokumen PDF penting: seret file ke layar, cari isinya, beri bintang dan kategori, lalu baca layar penuh.">
+<meta name="theme-color" content="#e8eeea">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css?v=1">
+<script>try { var t = JSON.parse(localStorage.getItem('pdfgallery.set') || '{}').theme; if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) { }</script>
+</head>
+<body>
+<div id="app">
+  <aside id="side" aria-label="Rak dan kategori">
+    <div class="brand"><img src="icon.svg" alt="" width="30" height="30"><b>PDF Gallery</b></div>
+    <button class="btn main" id="add" type="button"></button>
+    <nav id="nav"></nav>
+    <div id="foot"></div>
+  </aside>
+  <div id="scrim"></div>
+  <main id="main">
+    <header id="bar">
+      <button class="ib" id="menu" type="button" aria-label="Buka menu rak"></button>
+      <label class="search"><span id="sico"></span><input id="q" type="search" placeholder="Cari nama, isi, atau catatan" autocomplete="off" enterkeyhint="search" aria-label="Cari PDF"></label>
+      <button class="tb" id="bdate" type="button"></button>
+      <button class="tb" id="bsort" type="button"></button>
+      <button class="tb" id="bview" type="button"></button>
+      <button class="tb" id="bpick" type="button"></button>
+    </header>
+    <div id="scroll">
+      <div id="head"></div>
+      <div id="grid"></div>
+      <div id="empty"></div>
+    </div>
+  </main>
+</div>
+<div id="picks" role="toolbar" aria-label="Tindakan untuk file terpilih" hidden></div>
+<div id="imp" role="status" hidden></div>
+<div id="veil" hidden><div><b>Lepaskan untuk menyimpan</b><span id="veilT"></span></div></div>
+<div id="viewer" hidden></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" id="file" accept="application/pdf,.pdf" multiple hidden>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>
