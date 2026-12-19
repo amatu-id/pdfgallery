@@ -78,7 +78,7 @@ h1, h2, h3, h4, p, dl, dd { margin: 0; }
 .daftar .chk { left: 14px; top: 50%; margin-top: -12px; opacity: 1; border-color: var(--line); } .daftar .sel .chk { border-color: var(--acc); } .daftar .str { right: 44px; top: 50%; margin-top: -15px; opacity: 1; } .daftar .mor { right: 10px; top: 50%; margin-top: -15px; } .daftar .away { left: 52px; bottom: 4px; } .daftar .away .ic { width: 15px; }
 @media (hover: none) { .daftar .chk { pointer-events: auto; } .daftar .str:not(.on) { display: grid; } }
 
-#empty { display: grid; place-items: center; gap: 14px; min-height: 46vh; text-align: center; color: var(--mut); padding: 20px 0; } #empty p { max-width: 44ch; } .hero { display: grid; justify-items: center; gap: 12px; } .hero h2 { color: var(--ink); font-size: 21px; } .hero svg { width: min(320px, 80vw); margin-bottom: 6px; }
+#empty { display: grid; place-items: center; gap: 14px; min-height: 46vh; text-align: center; color: var(--mut); padding: 20px 0; } #empty p { max-width: 44ch; } .hero { display: grid; justify-items: center; gap: 12px; } .hero h2 { color: var(--ink); font-size: 21px; } .hero > svg { width: min(320px, 80vw); margin-bottom: 6px; }
 .hero .l { fill: var(--line); } .hero .a { fill: var(--acc); } .hero .b { fill: #e5483a; } .hero .c { fill: var(--star); } .hero .d { fill: none; stroke: var(--mut); stroke-width: 2; stroke-dasharray: 6 6; }
 
 /* ---- pilih banyak ---- */
